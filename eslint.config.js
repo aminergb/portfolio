@@ -7,21 +7,6 @@ const formattingRules = {
   semi: ['error', 'never'],
   quotes: ['error', 'single'],
   indent: ['error', 2],
-  'comma-dangle': ['error', 'never'],
-  'space-before-function-paren': ['error', 'never'],
-  'object-curly-spacing': ['error', 'always']
-  ,
-  'linebreak-style': ['error', 'unix'] // 👈 ajoute cette ligne
-
-  // 👇 Line spacing rules
-  // 'padding-line-between-statements': [
-  //   'error',
-  //   { blankLine: 'always', prev: 'import', next: '*' },
-  //   { blankLine: 'any', prev: 'import', next: 'import' },
-  //   { blankLine: 'always', prev: '*', next: 'return' },
-  //   { blankLine: 'always', prev: 'block-like', next: '*' }
-  // ],
-  // 'no-multiple-empty-lines': ['error', { max: 1, maxEOF: 0 }]
 }
 
 const jsConfig = {
